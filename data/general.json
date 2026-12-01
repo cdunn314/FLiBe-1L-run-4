@@ -175,7 +175,7 @@
             "enabled": true,
             "position": "on generator, at target plane, facing top and bottom",
             "data_directory": {"NaI": "260729_1L_FLiBe_run4_foils/DAQ"},
-            "data_url": null,
+            "data_url": "https://zenodo.org/records/24408775/files/260729_1L_FLiBe_run4_foils.zip?download=1",
             "detector_type": ["NaI"],
             "materials": [
                 {
